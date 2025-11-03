@@ -1,0 +1,1985 @@
+{
+    "5127142933": {
+        "balance": 1491000,
+        "model": [
+            "basic"
+        ],
+        "user_id": 5127142933,
+        "username": "duyduy221212",
+        "chat_id": 5127142933,
+        "created_at": "2025-07-15 09:58:22",
+        "referral_code": "REF5127142933",
+        "username_history": [],
+        "nap_content": "DW5127142933",
+        "transaction_history": [
+            {
+                "amount": 1000000,
+                "reason": "Hệ thống hoàn tiền",
+                "admin_id": 5127142933,
+                "timestamp": "2025-07-15 15:25:43"
+            },
+            {
+                "amount": 1000000,
+                "reason": "Hệ thống hoàn tiền",
+                "admin_id": 5127142933,
+                "timestamp": "2025-07-15 15:29:36"
+            },
+            {
+                "type": "buy_model",
+                "model": "basic",
+                "days": 7,
+                "price": 80000,
+                "purchase_time": "2025-07-15 18:17:42",
+                "expiry_time": "2025-07-22 18:17:34",
+                "admin_id": null
+            },
+            {
+                "type": "buy_model",
+                "model": "basic",
+                "days": 30,
+                "price": 150000,
+                "purchase_time": "2025-07-15 18:18:00",
+                "expiry_time": "2025-08-21 18:17:34",
+                "admin_id": null
+            },
+            {
+                "amount": 100000,
+                "reason": "Test",
+                "admin_id": 5127142933,
+                "timestamp": "2025-07-16 07:22:19"
+            },
+            {
+                "amount": 1000000,
+                "reason": "Trúng thưởng",
+                "admin_id": 5127142933,
+                "timestamp": "2025-07-22 08:04:00"
+            }
+        ],
+        "model_expiry": {
+            "basic": "2025-08-30 08:40:53"
+        },
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "used_keys": [
+            "khanh",
+            "khanh1",
+            "1h",
+            "hdjsj",
+            "jkgdf",
+            "ghjdg"
+        ]
+    },
+    "7362602519": {
+        "balance": 0,
+        "model": [],
+        "user_id": 7362602519,
+        "username": "7362602519",
+        "chat_id": 7362602519,
+        "created_at": "2025-07-15 10:57:55",
+        "referral_code": "REF7362602519",
+        "username_history": [],
+        "nap_content": "DW7362602519",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0
+    },
+    "5842991064": {
+        "balance": 0,
+        "model": [],
+        "user_id": 5842991064,
+        "username": "Khanhvivl",
+        "chat_id": 5842991064,
+        "created_at": "2025-07-15 15:30:40",
+        "referral_code": "REF5842991064",
+        "username_history": [],
+        "nap_content": "DW5842991064",
+        "transaction_history": [
+            {
+                "amount": 1000000,
+                "reason": "Hệ thống hoàn tiền",
+                "admin_id": 5127142933,
+                "timestamp": "2025-07-15 15:33:13"
+            },
+            {
+                "amount": -1000000,
+                "reason": "Lỗi bug hệ thống",
+                "admin_id": 5127142933,
+                "timestamp": "2025-07-15 15:33:51"
+            }
+        ],
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0
+    },
+    "6684862284": {
+        "balance": 0,
+        "model": [],
+        "model_expiry": {},
+        "user_id": 6684862284,
+        "username": "6684862284",
+        "chat_id": 6684862284,
+        "created_at": "2025-07-22 14:17:28",
+        "referral_code": "REF6684862284",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [
+            {
+                "username": "ID_6684862284",
+                "updated_at": "2025-07-23 09:05:13"
+            }
+        ],
+        "nap_content": "DW6684862284",
+        "used_keys": [
+            "1h"
+        ]
+    },
+    "7392425992": {
+        "balance": 0,
+        "model": [],
+        "model_expiry": {},
+        "user_id": 7392425992,
+        "username": "viduy002",
+        "chat_id": 7392425992,
+        "created_at": "2025-07-23 09:05:59",
+        "referral_code": "REF7392425992",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW7392425992",
+        "used_keys": [
+            "1h"
+        ]
+    },
+    "6148558836": {
+        "balance": 0,
+        "model": [
+            "basic"
+        ],
+        "model_expiry": {
+            "basic": "2025-08-31 09:57:18"
+        },
+        "user_id": 6148558836,
+        "username": "Rong2xVipSun",
+        "chat_id": 6148558836,
+        "created_at": "2025-07-23 09:55:10",
+        "referral_code": "REF6148558836",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [
+            {
+                "username": "Rong2x",
+                "updated_at": "2025-07-28 19:22:54"
+            }
+        ],
+        "nap_content": "DW6148558836",
+        "used_keys": [
+            "kha1",
+            "jdhg",
+            "kght"
+        ]
+    },
+    "6084510743": {
+        "balance": 0,
+        "model": [],
+        "model_expiry": {},
+        "user_id": 6084510743,
+        "username": "khanhduy1013",
+        "chat_id": 6084510743,
+        "created_at": "2025-07-23 18:18:52",
+        "referral_code": "REF6084510743",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW6084510743"
+    },
+    "7173233222": {
+        "balance": 0,
+        "model": [],
+        "model_expiry": {},
+        "user_id": 7173233222,
+        "username": "ctgroup01",
+        "chat_id": 7173233222,
+        "created_at": "2025-07-23 19:43:28",
+        "referral_code": "REF7173233222",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW7173233222",
+        "used_keys": [
+            "hjagsh"
+        ]
+    },
+    "1889516011": {
+        "balance": 0,
+        "model": [],
+        "model_expiry": {},
+        "user_id": 1889516011,
+        "username": "hi1679",
+        "chat_id": 1889516011,
+        "created_at": "2025-07-23 20:00:48",
+        "referral_code": "REF1889516011",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW1889516011",
+        "used_keys": [
+            "nsnsjsh"
+        ]
+    },
+    "5805235128": {
+        "balance": 0,
+        "model": [],
+        "model_expiry": {},
+        "user_id": 5805235128,
+        "username": "ID_5805235128",
+        "chat_id": 5805235128,
+        "created_at": "2025-07-23 20:03:06",
+        "referral_code": "REF5805235128",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW5805235128",
+        "used_keys": [
+            "kavdhd"
+        ]
+    },
+    "7805882036": {
+        "balance": 0,
+        "model": [
+            "basic"
+        ],
+        "model_expiry": {
+            "basic": "2025-08-19 20:10:08"
+        },
+        "user_id": 7805882036,
+        "username": "RANTOIDAY23",
+        "chat_id": 7805882036,
+        "created_at": "2025-07-23 20:10:05",
+        "referral_code": "REF7805882036",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW7805882036",
+        "used_keys": [
+            "hakhdd"
+        ]
+    },
+    "6025596814": {
+        "balance": 0,
+        "model": [],
+        "model_expiry": {},
+        "user_id": 6025596814,
+        "username": "NHUCONCAC1h",
+        "chat_id": 6025596814,
+        "created_at": "2025-07-23 20:18:44",
+        "referral_code": "REF6025596814",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW6025596814",
+        "used_keys": [
+            "kabdhhs"
+        ]
+    },
+    "7117809781": {
+        "balance": 0,
+        "model": [
+            "basic"
+        ],
+        "model_expiry": {
+            "basic": "2025-08-23 03:44:36"
+        },
+        "user_id": 7117809781,
+        "username": "camtopsunwin",
+        "chat_id": 7117809781,
+        "created_at": "2025-07-23 21:12:57",
+        "referral_code": "REF7117809781",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [
+            {
+                "username": "admswin88",
+                "updated_at": "2025-07-25 03:44:36"
+            }
+        ],
+        "nap_content": "DW7117809781",
+        "used_keys": [
+            "jfghh",
+            "kgdhj"
+        ]
+    },
+    "7736734825": {
+        "balance": 0,
+        "model": [
+            "basic"
+        ],
+        "model_expiry": {
+            "basic": "2025-08-22 02:07:32"
+        },
+        "user_id": 7736734825,
+        "username": "ID_7736734825",
+        "chat_id": 7736734825,
+        "created_at": "2025-07-24 02:07:17",
+        "referral_code": "REF7736734825",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW7736734825",
+        "used_keys": [
+            "jshhshs"
+        ]
+    },
+    "7071414779": {
+        "balance": 0,
+        "model": [],
+        "model_expiry": {},
+        "user_id": 7071414779,
+        "username": "Cskhtool88",
+        "chat_id": 7071414779,
+        "created_at": "2025-07-24 02:24:24",
+        "referral_code": "REF7071414779",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW7071414779",
+        "used_keys": [
+            "djjgndnh"
+        ]
+    },
+    "8113902500": {
+        "balance": 0,
+        "model": [
+            "basic"
+        ],
+        "model_expiry": {
+            "basic": "2025-08-16 21:43:04"
+        },
+        "user_id": 8113902500,
+        "username": "Lykhoian",
+        "chat_id": 8113902500,
+        "created_at": "2025-07-24 02:40:21",
+        "referral_code": "REF8113902500",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW8113902500",
+        "used_keys": [
+            "jksdah",
+            "jkdhgf"
+        ]
+    },
+    "7533018248": {
+        "balance": 0,
+        "model": [],
+        "model_expiry": {},
+        "user_id": 7533018248,
+        "username": "ID_7533018248",
+        "chat_id": 7533018248,
+        "created_at": "2025-07-24 08:52:18",
+        "referral_code": "REF7533018248",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW7533018248"
+    },
+    "6529348367": {
+        "balance": 0,
+        "model": [],
+        "model_expiry": {},
+        "user_id": 6529348367,
+        "username": "uocduocdepzai",
+        "chat_id": 6529348367,
+        "created_at": "2025-07-24 10:43:48",
+        "referral_code": "REF6529348367",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW6529348367"
+    },
+    "6801499848": {
+        "balance": 0,
+        "model": [],
+        "model_expiry": {},
+        "user_id": 6801499848,
+        "username": "S12real",
+        "chat_id": 6801499848,
+        "created_at": "2025-07-24 11:39:47",
+        "referral_code": "REF6801499848",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [
+            {
+                "username": "S12real",
+                "updated_at": "2025-07-26 15:25:07"
+            },
+            {
+                "username": "Toikonhoten",
+                "updated_at": "2025-07-27 17:09:34"
+            }
+        ],
+        "nap_content": "DW6801499848"
+    },
+    "8009795837": {
+        "balance": 0,
+        "model": [],
+        "model_expiry": {},
+        "user_id": 8009795837,
+        "username": "ID_8009795837",
+        "chat_id": 8009795837,
+        "created_at": "2025-07-24 16:43:48",
+        "referral_code": "REF8009795837",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW8009795837"
+    },
+    "6665552677": {
+        "balance": 0,
+        "model": [],
+        "model_expiry": {},
+        "user_id": 6665552677,
+        "username": "ID_6665552677",
+        "chat_id": 6665552677,
+        "created_at": "2025-07-24 19:41:14",
+        "referral_code": "REF6665552677",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW6665552677",
+        "used_keys": [
+            "djjgh"
+        ]
+    },
+    "6020088518": {
+        "balance": 0,
+        "model": [],
+        "model_expiry": {},
+        "user_id": 6020088518,
+        "username": "hknamvip",
+        "chat_id": 6020088518,
+        "created_at": "2025-07-24 20:23:07",
+        "referral_code": "REF6020088518",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW6020088518"
+    },
+    "7655279086": {
+        "balance": 0,
+        "model": [],
+        "model_expiry": {},
+        "user_id": 7655279086,
+        "username": "nguaphecos110",
+        "chat_id": 7655279086,
+        "created_at": "2025-07-24 21:04:36",
+        "referral_code": "REF7655279086",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW7655279086"
+    },
+    "7551481004": {
+        "balance": 0,
+        "model": [],
+        "model_expiry": {},
+        "user_id": 7551481004,
+        "username": "muonbu12",
+        "chat_id": 7551481004,
+        "created_at": "2025-07-24 21:05:31",
+        "referral_code": "REF7551481004",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW7551481004"
+    },
+    "6511075644": {
+        "balance": 0,
+        "model": [],
+        "model_expiry": {},
+        "user_id": 6511075644,
+        "username": "ximliem",
+        "chat_id": 6511075644,
+        "created_at": "2025-07-24 21:05:49",
+        "referral_code": "REF6511075644",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW6511075644"
+    },
+    "7758671598": {
+        "balance": 0,
+        "model": [],
+        "model_expiry": {},
+        "user_id": 7758671598,
+        "username": "axobantool",
+        "chat_id": -1002414316690,
+        "created_at": "2025-07-24 23:14:03",
+        "referral_code": "REF7758671598",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW7758671598",
+        "used_keys": [
+            "jhaj"
+        ]
+    },
+    "7658919483": {
+        "balance": 0,
+        "model": [],
+        "model_expiry": {},
+        "user_id": 7658919483,
+        "username": "ID_7658919483",
+        "chat_id": 7658919483,
+        "created_at": "2025-07-25 04:45:15",
+        "referral_code": "REF7658919483",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW7658919483",
+        "used_keys": [
+            "ndjsjs"
+        ]
+    },
+    "6602318562": {
+        "balance": 0,
+        "model": [
+            "basic"
+        ],
+        "model_expiry": {
+            "basic": "2025-08-24 04:47:04"
+        },
+        "user_id": 6602318562,
+        "username": "dtlbankao",
+        "chat_id": 6602318562,
+        "created_at": "2025-07-26 02:39:47",
+        "referral_code": "REF6602318562",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW6602318562",
+        "used_keys": [
+            "ndksjsh"
+        ]
+    },
+    "6652980048": {
+        "balance": 0,
+        "model": [],
+        "model_expiry": {},
+        "user_id": 6652980048,
+        "username": "ID_6652980048",
+        "chat_id": 6652980048,
+        "created_at": "2025-07-26 10:33:49",
+        "referral_code": "REF6652980048",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW6652980048"
+    },
+    "6430326590": {
+        "balance": 0,
+        "model": [],
+        "model_expiry": {},
+        "user_id": 6430326590,
+        "username": "giavy45",
+        "chat_id": 6430326590,
+        "created_at": "2025-07-26 23:55:24",
+        "referral_code": "REF6430326590",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW6430326590",
+        "used_keys": [
+            "hgcb",
+            "fjjbd"
+        ]
+    },
+    "7070222912": {
+        "balance": 0,
+        "model": [],
+        "model_expiry": {},
+        "user_id": 7070222912,
+        "username": "ID_7070222912",
+        "chat_id": 7070222912,
+        "created_at": "2025-07-27 01:55:16",
+        "referral_code": "REF7070222912",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW7070222912"
+    },
+    "5894398745": {
+        "balance": 0,
+        "model": [],
+        "model_expiry": {},
+        "user_id": 5894398745,
+        "username": "S15Hai",
+        "chat_id": 5894398745,
+        "created_at": "2025-07-28 20:52:56",
+        "referral_code": "REF5894398745",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW5894398745",
+        "used_keys": [
+            "haibulonsuna"
+        ]
+    },
+    "7946343507": {
+        "balance": 0,
+        "model": [],
+        "model_expiry": {},
+        "user_id": 7946343507,
+        "username": "MINHDUY_11",
+        "chat_id": 7946343507,
+        "created_at": "2025-07-29 01:45:21",
+        "referral_code": "REF7946343507",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW7946343507",
+        "used_keys": [
+            "djhshs"
+        ]
+    },
+    "1717888254": {
+        "balance": 0,
+        "model": [],
+        "model_expiry": {},
+        "user_id": 1717888254,
+        "username": "Bo098618",
+        "chat_id": 1717888254,
+        "created_at": "2025-07-29 02:02:07",
+        "referral_code": "REF1717888254",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW1717888254",
+        "used_keys": [
+            "kht"
+        ]
+    },
+    "6092109358": {
+        "balance": 0,
+        "model": [],
+        "model_expiry": {},
+        "user_id": 6092109358,
+        "username": "ID_6092109358",
+        "chat_id": 6092109358,
+        "created_at": "2025-07-29 02:19:32",
+        "referral_code": "REF6092109358",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW6092109358",
+        "used_keys": [
+            "trungdepzai"
+        ]
+    },
+    "8031819428": {
+        "balance": 0,
+        "model": [],
+        "model_expiry": {},
+        "user_id": 8031819428,
+        "username": "ID_8031819428",
+        "chat_id": 8031819428,
+        "created_at": "2025-07-29 03:10:40",
+        "referral_code": "REF8031819428",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW8031819428"
+    },
+    "7366942503": {
+        "balance": 0,
+        "model": [],
+        "model_expiry": {},
+        "user_id": 7366942503,
+        "username": "Robuxmmo",
+        "chat_id": 7366942503,
+        "created_at": "2025-07-29 04:27:22",
+        "referral_code": "REF7366942503",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW7366942503",
+        "used_keys": [
+            "hdjndsj",
+            "kfjs"
+        ]
+    },
+    "7136455877": {
+        "balance": 0,
+        "model": [],
+        "model_expiry": {},
+        "user_id": 7136455877,
+        "username": "diconcumtxxxs4",
+        "chat_id": 7136455877,
+        "created_at": "2025-07-29 05:34:28",
+        "referral_code": "REF7136455877",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW7136455877"
+    },
+    "8090159565": {
+        "balance": 0,
+        "model": [],
+        "model_expiry": {},
+        "user_id": 8090159565,
+        "username": "Vip898989877",
+        "chat_id": 8090159565,
+        "created_at": "2025-07-29 06:22:02",
+        "referral_code": "REF8090159565",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW8090159565"
+    },
+    "5969979285": {
+        "balance": 0,
+        "model": [],
+        "model_expiry": {},
+        "user_id": 5969979285,
+        "username": "chungcon1113",
+        "chat_id": 5969979285,
+        "created_at": "2025-07-29 09:35:56",
+        "referral_code": "REF5969979285",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW5969979285"
+    },
+    "6945229313": {
+        "balance": 0,
+        "model": [],
+        "model_expiry": {},
+        "user_id": 6945229313,
+        "username": "ID_6945229313",
+        "chat_id": 6945229313,
+        "created_at": "2025-07-29 18:55:23",
+        "referral_code": "REF6945229313",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW6945229313"
+    },
+    "6625262054": {
+        "balance": 0,
+        "model": [],
+        "model_expiry": {},
+        "user_id": 6625262054,
+        "username": "nhavuaa",
+        "chat_id": 6625262054,
+        "created_at": "2025-07-29 19:18:40",
+        "referral_code": "REF6625262054",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW6625262054"
+    },
+    "8170613901": {
+        "balance": 0,
+        "model": [],
+        "model_expiry": {},
+        "user_id": 8170613901,
+        "username": "ID_8170613901",
+        "chat_id": 8170613901,
+        "created_at": "2025-07-29 19:21:52",
+        "referral_code": "REF8170613901",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW8170613901"
+    },
+    "7428015262": {
+        "balance": 0,
+        "model": [
+            "basic"
+        ],
+        "model_expiry": {
+            "basic": "2025-08-29 18:42:51"
+        },
+        "user_id": 7428015262,
+        "username": "ID_7428015262",
+        "chat_id": 7428015262,
+        "created_at": "2025-07-29 19:44:35",
+        "referral_code": "REF7428015262",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW7428015262",
+        "used_keys": [
+            "hdjsj",
+            "duyninhdeptrai"
+        ]
+    },
+    "7285873313": {
+        "balance": 0,
+        "model": [],
+        "model_expiry": {},
+        "user_id": 7285873313,
+        "username": "miolatao",
+        "chat_id": 7285873313,
+        "created_at": "2025-07-29 19:55:12",
+        "referral_code": "REF7285873313",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW7285873313",
+        "used_keys": [
+            "hshshs",
+            "ggchjb",
+            "oiefhgf"
+        ]
+    },
+    "6461654300": {
+        "balance": 0,
+        "model": [
+            "basic"
+        ],
+        "model_expiry": {
+            "basic": "2025-09-02 21:54:24"
+        },
+        "user_id": 6461654300,
+        "username": "ID_6461654300",
+        "chat_id": 6461654300,
+        "created_at": "2025-07-29 20:29:56",
+        "referral_code": "REF6461654300",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW6461654300",
+        "used_keys": [
+            "thoacuahi",
+            "thoa994"
+        ]
+    },
+    "7598401539": {
+        "balance": 0,
+        "model": [],
+        "model_expiry": {},
+        "user_id": 7598401539,
+        "username": "cocaimaulonhh",
+        "chat_id": 7598401539,
+        "created_at": "2025-07-29 22:33:00",
+        "referral_code": "REF7598401539",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW7598401539",
+        "used_keys": [
+            "boronglamaimai"
+        ]
+    },
+    "6990253188": {
+        "balance": 0,
+        "model": [],
+        "model_expiry": {},
+        "user_id": 6990253188,
+        "username": "tiendats9",
+        "chat_id": 6990253188,
+        "created_at": "2025-07-30 00:18:01",
+        "referral_code": "REF6990253188",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW6990253188"
+    },
+    "6122747092": {
+        "balance": 0,
+        "model": [],
+        "model_expiry": {},
+        "user_id": 6122747092,
+        "username": "ID_6122747092",
+        "chat_id": 6122747092,
+        "created_at": "2025-07-30 00:46:09",
+        "referral_code": "REF6122747092",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW6122747092",
+        "used_keys": [
+            "jksadf"
+        ]
+    },
+    "8078178240": {
+        "balance": 0,
+        "model": [],
+        "model_expiry": {},
+        "user_id": 8078178240,
+        "username": "ID_8078178240",
+        "chat_id": 8078178240,
+        "created_at": "2025-07-30 02:18:22",
+        "referral_code": "REF8078178240",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW8078178240"
+    },
+    "7898613909": {
+        "balance": 0,
+        "model": [],
+        "model_expiry": {},
+        "user_id": 7898613909,
+        "username": "ID_7898613909",
+        "chat_id": 7898613909,
+        "created_at": "2025-07-30 09:11:28",
+        "referral_code": "REF7898613909",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW7898613909"
+    },
+    "7226796542": {
+        "balance": 0,
+        "model": [],
+        "model_expiry": {},
+        "user_id": 7226796542,
+        "username": "Idols37",
+        "chat_id": 7226796542,
+        "created_at": "2025-07-30 09:33:01",
+        "referral_code": "REF7226796542",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW7226796542"
+    },
+    "7637098400": {
+        "balance": 0,
+        "model": [],
+        "model_expiry": {},
+        "user_id": 7637098400,
+        "username": "ID_7637098400",
+        "chat_id": 7637098400,
+        "created_at": "2025-07-30 09:45:08",
+        "referral_code": "REF7637098400",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW7637098400"
+    },
+    "6171758511": {
+        "balance": 0,
+        "model": [
+            "basic"
+        ],
+        "model_expiry": {
+            "basic": "2025-08-12 07:13:07"
+        },
+        "user_id": 6171758511,
+        "username": "ALOCR722",
+        "chat_id": 6171758511,
+        "created_at": "2025-07-30 11:31:41",
+        "referral_code": "REF6171758511",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW6171758511",
+        "used_keys": [
+            "dalgadsh",
+            "ksahdjkght"
+        ]
+    },
+    "6515263359": {
+        "balance": 0,
+        "model": [],
+        "model_expiry": {},
+        "user_id": 6515263359,
+        "username": "vuleminj",
+        "chat_id": 6515263359,
+        "created_at": "2025-07-31 04:12:39",
+        "referral_code": "REF6515263359",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW6515263359",
+        "used_keys": [
+            "thanhtung"
+        ]
+    },
+    "8163465438": {
+        "balance": 0,
+        "model": [],
+        "model_expiry": {},
+        "user_id": 8163465438,
+        "username": "ID_8163465438",
+        "chat_id": 8163465438,
+        "created_at": "2025-07-31 04:29:32",
+        "referral_code": "REF8163465438",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW8163465438"
+    },
+    "6365020172": {
+        "balance": 0,
+        "model": [],
+        "model_expiry": {},
+        "user_id": 6365020172,
+        "username": "ID_6365020172",
+        "chat_id": 6365020172,
+        "created_at": "2025-07-31 04:32:08",
+        "referral_code": "REF6365020172",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW6365020172"
+    },
+    "7898283671": {
+        "balance": 0,
+        "model": [],
+        "model_expiry": {},
+        "user_id": 7898283671,
+        "username": "ID_7898283671",
+        "chat_id": 7898283671,
+        "created_at": "2025-07-31 08:54:39",
+        "referral_code": "REF7898283671",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW7898283671"
+    },
+    "8464139044": {
+        "balance": 0,
+        "model": [],
+        "model_expiry": {},
+        "user_id": 8464139044,
+        "username": "ID_8464139044",
+        "chat_id": 8464139044,
+        "created_at": "2025-07-31 20:09:45",
+        "referral_code": "REF8464139044",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW8464139044",
+        "used_keys": [
+            "bsnsk"
+        ]
+    },
+    "6711310700": {
+        "balance": 0,
+        "model": [],
+        "model_expiry": {},
+        "user_id": 6711310700,
+        "username": "ID_6711310700",
+        "chat_id": 6711310700,
+        "created_at": "2025-08-01 01:25:37",
+        "referral_code": "REF6711310700",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW6711310700"
+    },
+    "7897315113": {
+        "balance": 0,
+        "model": [],
+        "model_expiry": {},
+        "user_id": 7897315113,
+        "username": "BaoGold6868",
+        "chat_id": 7897315113,
+        "created_at": "2025-08-01 03:45:52",
+        "referral_code": "REF7897315113",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW7897315113",
+        "used_keys": [
+            "ngay"
+        ]
+    },
+    "6815038473": {
+        "balance": 0,
+        "model": [],
+        "model_expiry": {},
+        "user_id": 6815038473,
+        "username": "haidotx206",
+        "chat_id": 6815038473,
+        "created_at": "2025-08-01 05:29:13",
+        "referral_code": "REF6815038473",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW6815038473"
+    },
+    "6401573667": {
+        "balance": 0,
+        "model": [],
+        "model_expiry": {},
+        "user_id": 6401573667,
+        "username": "hvd_102",
+        "chat_id": 6401573667,
+        "created_at": "2025-08-01 11:03:58",
+        "referral_code": "REF6401573667",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW6401573667"
+    },
+    "7035195752": {
+        "balance": 0,
+        "model": [],
+        "model_expiry": {},
+        "user_id": 7035195752,
+        "username": "ledihbag",
+        "chat_id": 7035195752,
+        "created_at": "2025-08-01 11:09:17",
+        "referral_code": "REF7035195752",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW7035195752"
+    },
+    "8092459698": {
+        "balance": 0,
+        "model": [],
+        "model_expiry": {},
+        "user_id": 8092459698,
+        "username": "phuoglinh",
+        "chat_id": 8092459698,
+        "created_at": "2025-08-01 11:14:35",
+        "referral_code": "REF8092459698",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW8092459698"
+    },
+    "5864367733": {
+        "balance": 0,
+        "model": [],
+        "model_expiry": {},
+        "user_id": 5864367733,
+        "username": "chuhuonghh",
+        "chat_id": 5864367733,
+        "created_at": "2025-08-01 11:17:03",
+        "referral_code": "REF5864367733",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW5864367733"
+    },
+    "6942650930": {
+        "balance": 0,
+        "model": [],
+        "model_expiry": {},
+        "user_id": 6942650930,
+        "username": "ID_6942650930",
+        "chat_id": 6942650930,
+        "created_at": "2025-08-01 19:26:44",
+        "referral_code": "REF6942650930",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW6942650930"
+    },
+    "7780640154": {
+        "balance": 0,
+        "model": [],
+        "model_expiry": {},
+        "user_id": 7780640154,
+        "username": "huydev",
+        "chat_id": 7780640154,
+        "created_at": "2025-08-01 19:31:17",
+        "referral_code": "REF7780640154",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW7780640154"
+    },
+    "6651547124": {
+        "balance": 0,
+        "model": [],
+        "model_expiry": {},
+        "user_id": 6651547124,
+        "username": "ID_6651547124",
+        "chat_id": 6651547124,
+        "created_at": "2025-08-01 19:57:02",
+        "referral_code": "REF6651547124",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW6651547124"
+    },
+    "7590130040": {
+        "balance": 0,
+        "model": [],
+        "model_expiry": {},
+        "user_id": 7590130040,
+        "username": "ID_7590130040",
+        "chat_id": 7590130040,
+        "created_at": "2025-08-01 21:34:08",
+        "referral_code": "REF7590130040",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW7590130040",
+        "used_keys": [
+            "bekhsh"
+        ]
+    },
+    "6354729945": {
+        "balance": 0,
+        "model": [],
+        "model_expiry": {},
+        "user_id": 6354729945,
+        "username": "uhuyen20",
+        "chat_id": 6354729945,
+        "created_at": "2025-08-02 06:23:13",
+        "referral_code": "REF6354729945",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW6354729945"
+    },
+    "5980667948": {
+        "balance": 0,
+        "model": [],
+        "model_expiry": {},
+        "user_id": 5980667948,
+        "username": "ID_5980667948",
+        "chat_id": 5980667948,
+        "created_at": "2025-08-02 15:31:21",
+        "referral_code": "REF5980667948",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW5980667948"
+    },
+    "7431377973": {
+        "balance": 0,
+        "model": [],
+        "model_expiry": {},
+        "user_id": 7431377973,
+        "username": "nqstx08",
+        "chat_id": 7431377973,
+        "created_at": "2025-08-02 21:46:42",
+        "referral_code": "REF7431377973",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW7431377973"
+    },
+    "7629796721": {
+        "balance": 0,
+        "model": [],
+        "model_expiry": {},
+        "user_id": 7629796721,
+        "username": "ID_7629796721",
+        "chat_id": 7629796721,
+        "created_at": "2025-08-02 22:12:39",
+        "referral_code": "REF7629796721",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW7629796721"
+    },
+    "7275261237": {
+        "balance": 0,
+        "model": [],
+        "model_expiry": {},
+        "user_id": 7275261237,
+        "username": "ID_7275261237",
+        "chat_id": 7275261237,
+        "created_at": "2025-08-02 22:53:56",
+        "referral_code": "REF7275261237",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW7275261237"
+    },
+    "7396486994": {
+        "balance": 0,
+        "model": [
+            "basic"
+        ],
+        "model_expiry": {
+            "basic": "2025-08-13 07:14:56"
+        },
+        "user_id": 7396486994,
+        "username": "Ocnhoas22",
+        "chat_id": 7396486994,
+        "created_at": "2025-08-03 01:51:01",
+        "referral_code": "REF7396486994",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [
+            {
+                "username": "Ocdznhoa",
+                "updated_at": "2025-08-06 02:22:23"
+            }
+        ],
+        "nap_content": "DW7396486994",
+        "used_keys": [
+            "rong",
+            "loikey",
+            "ngay"
+        ]
+    },
+    "7880218319": {
+        "balance": 0,
+        "model": [
+            "basic"
+        ],
+        "model_expiry": {
+            "basic": "2025-09-01 03:01:52"
+        },
+        "user_id": 7880218319,
+        "username": "haodeptraisieucap",
+        "chat_id": 7880218319,
+        "created_at": "2025-08-03 03:00:09",
+        "referral_code": "REF7880218319",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW7880218319",
+        "used_keys": [
+            "nsbejsh"
+        ]
+    },
+    "7667255686": {
+        "balance": 0,
+        "model": [],
+        "model_expiry": {},
+        "user_id": 7667255686,
+        "username": "Khangmio1111",
+        "chat_id": 7667255686,
+        "created_at": "2025-08-03 03:28:53",
+        "referral_code": "REF7667255686",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW7667255686"
+    },
+    "7116712142": {
+        "balance": 0,
+        "model": [],
+        "model_expiry": {},
+        "user_id": 7116712142,
+        "username": "long_ca24",
+        "chat_id": 7116712142,
+        "created_at": "2025-08-03 03:59:53",
+        "referral_code": "REF7116712142",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW7116712142"
+    },
+    "7329659919": {
+        "balance": 0,
+        "model": [],
+        "model_expiry": {},
+        "user_id": 7329659919,
+        "username": "s13hupsun",
+        "chat_id": 7329659919,
+        "created_at": "2025-08-03 07:08:12",
+        "referral_code": "REF7329659919",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW7329659919"
+    },
+    "6550139205": {
+        "balance": 0,
+        "model": [],
+        "model_expiry": {},
+        "user_id": 6550139205,
+        "username": "toanc",
+        "chat_id": 6550139205,
+        "created_at": "2025-08-03 13:01:42",
+        "referral_code": "REF6550139205",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW6550139205"
+    },
+    "7560079125": {
+        "balance": 0,
+        "model": [],
+        "model_expiry": {},
+        "user_id": 7560079125,
+        "username": "ID_7560079125",
+        "chat_id": 7560079125,
+        "created_at": "2025-08-03 14:57:48",
+        "referral_code": "REF7560079125",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW7560079125"
+    },
+    "6455290416": {
+        "balance": 0,
+        "model": [],
+        "model_expiry": {},
+        "user_id": 6455290416,
+        "username": "shizukak1",
+        "chat_id": 6455290416,
+        "created_at": "2025-08-03 16:27:40",
+        "referral_code": "REF6455290416",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW6455290416"
+    },
+    "5897934265": {
+        "balance": 0,
+        "model": [],
+        "model_expiry": {},
+        "user_id": 5897934265,
+        "username": "Nam131934",
+        "chat_id": 5897934265,
+        "created_at": "2025-08-03 16:42:21",
+        "referral_code": "REF5897934265",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW5897934265"
+    },
+    "8422306760": {
+        "balance": 0,
+        "model": [],
+        "model_expiry": {},
+        "user_id": 8422306760,
+        "username": "ID_8422306760",
+        "chat_id": 8422306760,
+        "created_at": "2025-08-03 16:42:58",
+        "referral_code": "REF8422306760",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW8422306760"
+    },
+    "7608886912": {
+        "balance": 0,
+        "model": [],
+        "model_expiry": {},
+        "user_id": 7608886912,
+        "username": "ID_7608886912",
+        "chat_id": 7608886912,
+        "created_at": "2025-08-03 18:44:09",
+        "referral_code": "REF7608886912",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW7608886912"
+    },
+    "7286063333": {
+        "balance": 0,
+        "model": [],
+        "model_expiry": {},
+        "user_id": 7286063333,
+        "username": "Thu_mmoz",
+        "chat_id": 7286063333,
+        "created_at": "2025-08-03 18:58:48",
+        "referral_code": "REF7286063333",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW7286063333"
+    },
+    "7013390934": {
+        "balance": 0,
+        "model": [],
+        "model_expiry": {},
+        "user_id": 7013390934,
+        "username": "ID_7013390934",
+        "chat_id": 7013390934,
+        "created_at": "2025-08-03 22:32:44",
+        "referral_code": "REF7013390934",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW7013390934"
+    },
+    "6330513130": {
+        "balance": 0,
+        "model": [],
+        "model_expiry": {},
+        "user_id": 6330513130,
+        "username": "ID_6330513130",
+        "chat_id": 6330513130,
+        "created_at": "2025-08-04 04:08:52",
+        "referral_code": "REF6330513130",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW6330513130"
+    },
+    "6345737857": {
+        "balance": 0,
+        "model": [],
+        "model_expiry": {},
+        "user_id": 6345737857,
+        "username": "ID_6345737857",
+        "chat_id": 6345737857,
+        "created_at": "2025-08-04 07:34:22",
+        "referral_code": "REF6345737857",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW6345737857"
+    },
+    "7300615192": {
+        "balance": 0,
+        "model": [],
+        "model_expiry": {},
+        "user_id": 7300615192,
+        "username": "ID_7300615192",
+        "chat_id": 7300615192,
+        "created_at": "2025-08-04 20:06:08",
+        "referral_code": "REF7300615192",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW7300615192",
+        "used_keys": [
+            "kbfffhb"
+        ]
+    },
+    "5355091912": {
+        "balance": 0,
+        "model": [],
+        "model_expiry": {},
+        "user_id": 5355091912,
+        "username": "ID_5355091912",
+        "chat_id": 5355091912,
+        "created_at": "2025-08-05 01:18:30",
+        "referral_code": "REF5355091912",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW5355091912"
+    },
+    "8102866984": {
+        "balance": 0,
+        "model": [],
+        "model_expiry": {},
+        "user_id": 8102866984,
+        "username": "S17vip",
+        "chat_id": 8102866984,
+        "created_at": "2025-08-05 05:52:44",
+        "referral_code": "REF8102866984",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW8102866984"
+    },
+    "1939216174": {
+        "balance": 0,
+        "model": [],
+        "model_expiry": {},
+        "user_id": 1939216174,
+        "username": "ID_1939216174",
+        "chat_id": 1939216174,
+        "created_at": "2025-08-05 18:26:21",
+        "referral_code": "REF1939216174",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW1939216174"
+    },
+    "6817256341": {
+        "balance": 0,
+        "model": [
+            "basic"
+        ],
+        "model_expiry": {
+            "basic": "2025-09-03 23:36:15"
+        },
+        "user_id": 6817256341,
+        "username": "ID_6817256341",
+        "chat_id": 6817256341,
+        "created_at": "2025-08-05 23:14:06",
+        "referral_code": "REF6817256341",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW6817256341",
+        "used_keys": [
+            "bsbsjsn"
+        ]
+    },
+    "6769977668": {
+        "balance": 0,
+        "model": [
+            "basic"
+        ],
+        "model_expiry": {
+            "basic": "2025-08-12 00:39:06"
+        },
+        "user_id": 6769977668,
+        "username": "Hiemnhatnam",
+        "chat_id": 6769977668,
+        "created_at": "2025-08-06 00:28:09",
+        "referral_code": "REF6769977668",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW6769977668",
+        "used_keys": [
+            "nskkbga"
+        ]
+    },
+    "7589189042": {
+        "balance": 0,
+        "model": [],
+        "model_expiry": {},
+        "user_id": 7589189042,
+        "username": "tienhehe1",
+        "chat_id": 7589189042,
+        "created_at": "2025-08-06 07:39:53",
+        "referral_code": "REF7589189042",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW7589189042"
+    },
+    "7560849341": {
+        "balance": 0,
+        "model": [],
+        "model_expiry": {},
+        "user_id": 7560849341,
+        "username": "hatronghoann",
+        "chat_id": 7560849341,
+        "created_at": "2025-08-06 07:39:56",
+        "referral_code": "REF7560849341",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW7560849341"
+    },
+    "7396216218": {
+        "balance": 0,
+        "model": [],
+        "model_expiry": {},
+        "user_id": 7396216218,
+        "username": "minhthuan976",
+        "chat_id": 7396216218,
+        "created_at": "2025-08-06 07:45:32",
+        "referral_code": "REF7396216218",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW7396216218"
+    },
+    "8298678338": {
+        "balance": 0,
+        "model": [],
+        "model_expiry": {},
+        "user_id": 8298678338,
+        "username": "chuotnet",
+        "chat_id": 8298678338,
+        "created_at": "2025-08-06 10:34:22",
+        "referral_code": "REF8298678338",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW8298678338"
+    },
+    "7499529916": {
+        "balance": 0,
+        "model": [
+            "basic"
+        ],
+        "model_expiry": {
+            "basic": "2025-08-10 21:23:15"
+        },
+        "user_id": 7499529916,
+        "username": "cskh_PhiIsMe",
+        "chat_id": 7499529916,
+        "created_at": "2025-08-06 21:22:34",
+        "referral_code": "REF7499529916",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW7499529916",
+        "used_keys": [
+            "kashlui"
+        ]
+    },
+    "7519355143": {
+        "balance": 0,
+        "model": [
+            "basic"
+        ],
+        "model_expiry": {
+            "basic": "2025-09-07 18:18:29"
+        },
+        "user_id": 7519355143,
+        "username": "alltools22222",
+        "chat_id": 7519355143,
+        "created_at": "2025-08-09 18:17:07",
+        "referral_code": "REF7519355143",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW7519355143",
+        "used_keys": [
+            "jksahiju"
+        ]
+    },
+    "7133191568": {
+        "balance": 0,
+        "model": [],
+        "model_expiry": {},
+        "user_id": 7133191568,
+        "username": "Vinhmaycayuytins1",
+        "chat_id": 7133191568,
+        "created_at": "2025-08-10 17:41:11",
+        "referral_code": "REF7133191568",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW7133191568"
+    },
+    "7803712741": {
+        "balance": 0,
+        "model": [],
+        "model_expiry": {},
+        "user_id": 7803712741,
+        "username": "changaiyeumai1nguoii",
+        "chat_id": 7803712741,
+        "created_at": "2025-08-10 17:43:38",
+        "referral_code": "REF7803712741",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW7803712741"
+    },
+    "6932908421": {
+        "balance": 0,
+        "model": [],
+        "model_expiry": {},
+        "user_id": 6932908421,
+        "username": "Khiemmmmmmmmm",
+        "chat_id": 6932908421,
+        "created_at": "2025-08-11 08:36:18",
+        "referral_code": "REF6932908421",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW6932908421"
+    },
+    "5727831635": {
+        "balance": 0,
+        "model": [],
+        "model_expiry": {},
+        "user_id": 5727831635,
+        "username": "s29latao",
+        "chat_id": 5727831635,
+        "created_at": "2025-08-11 17:03:20",
+        "referral_code": "REF5727831635",
+        "referred_by": null,
+        "referred_users": [],
+        "referral_commission": 0,
+        "withdrawn_commission": 0,
+        "username_history": [],
+        "nap_content": "DW5727831635"
+    }
+}
